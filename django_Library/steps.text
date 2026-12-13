@@ -1,0 +1,39 @@
+admin
+admin@gmail.com
+Tarun@2805
+
+pip install python-decouple
+pip freeze > requirements.txt
+type requirements.txt
+
+=============================================================
+step1
+docker compose up --build
+docker compose up --build
+
+
+create docker repository=>
+
+docker push tarun2805/library_mangement_sytem:tagname
+===============================================================
+docker login 
+
+docker tag django_library-backend:latest tarun2805/library_mangement_sytem:backend-v1
+
+docker tag django_library-frontend:latest tarun2805/library_mangement_sytem:frontend-v1
+
+=============================================================
+docker hub push =>
+
+docker push tarun2805/library_mangement_sytem:backend-v1
+
+docker push tarun2805/library_mangement_sytem:frontend-v1
+
+==============================================================================
+
+docker push tarun2805/library_mangement_sytem:backend-v1
+
+docker push tarun2805/library_mangement_sytem:frontend-v1
+
+==================================================================================
+
